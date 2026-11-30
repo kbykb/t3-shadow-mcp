@@ -1,0 +1,46 @@
+{
+  "name": "t3-shadow-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency local MCP server for T3 Code: lossless parallel shadow-cloning from warm threads/subagents, SL conversation rollback, and batch sidebar cleanup.",
+  "type": "module",
+  "main": "./server.mjs",
+  "bin": {
+    "t3-shadow-mcp": "./server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./server.mjs",
+    "check": "node --check ./server.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "t3-code",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "multi-agent",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "fork",
+    "rollback"
+  ],
+  "author": "kbykb",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kbykb/t3-shadow-mcp.git"
+  },
+  "homepage": "https://github.com/kbykb/t3-shadow-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/kbykb/t3-shadow-mcp/issues"
+  }
+}
