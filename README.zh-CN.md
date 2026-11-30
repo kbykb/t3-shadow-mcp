@@ -1,8 +1,8 @@
 # t3-shadow-mcp
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [Antigravity V3 无损补丁套件（macOS & Windows）](./antigravity-patch/README.zh-CN.md)
 
-**专为 [T3 Code](https://github.com/pingdotgg/t3code) 打造的零依赖本地 MCP 服务**：无需修改一行 T3 源码，让所有接入 T3 Code 的 Agent（Claude Code、Codex、Antigravity 等）直接拥有**热记忆子 Agent 批量无损影分身并行 + SL 无损回档 + 批量侧边栏归档**能力。
+**专为 [T3 Code](https://github.com/pingdotgg/t3code) 打造的零依赖本地 MCP 服务**：Claude Code / Codex **无需任何补丁**开箱 100% 满血；Antigravity 搭配仓库内置的跨平台 [**`antigravity-patch/` V3 套件（macOS & Windows）**](./antigravity-patch/README.zh-CN.md) 同样 100% 满血，让所有 Agent 拥有**热记忆子 Agent 批量无损影分身并行 + SL 无损回档 + 批量侧边栏归档**能力。
 
 ---
 
@@ -23,7 +23,7 @@ T3 Code 内置 MCP 已经支持派发空白子 Agent（`delegate_task`）和单�
 | :--- | :--- | :--- | :--- |
 | **Claude Code** | **100% 满血无损 `native_fork`**（0 `Context handoff`） | **100% 原生无损回滚**（`checkpoint.rollback`） | 原厂 T3 直接开箱满血 |
 | **Codex** | **100% 满血无损 `native_fork`**（0 `Context handoff`） | **100% 原生无损回滚**（`checkpoint.rollback`） | 原厂 T3 直接开箱满血 |
-| **Antigravity** | 原厂同样可用（自动降级 `portable_context` 摘要交接并显式给出 `warning`） | 适配器支持回滚时即生效 | 搭配 Antigravity 无损 `session/fork` 代理/补丁后，可解锁 **100% 无损 `native_fork` + 精确步级回滚** |
+| **Antigravity** | 原厂同样可用（自动降级 `portable_context` 摘要交接并显式给出 `warning`） | 适配器支持回滚时即生效 | 搭配本仓库自带的 [**`antigravity-patch/` V3 补丁套件（macOS & Windows）**](./antigravity-patch/README.zh-CN.md) 即可同样解锁 **100% 满血无损 `native_fork` + 无损 `checkpoint.rollback` + 死锁自愈** |
 
 ---
 

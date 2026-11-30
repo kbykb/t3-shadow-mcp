@@ -1,8 +1,8 @@
 # t3-shadow-mcp
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [Antigravity V3 Lossless Patch (macOS & Windows)](./antigravity-patch/README.md)
 
-**Zero-dependency local MCP server for [T3 Code](https://github.com/pingdotgg/t3code)** that equips every agent (Claude Code, Codex, Antigravity, etc.) with **parallel hot-memory shadow-cloning**, **SL conversation rollback (including delegated subagents)**, and **batch sidebar cleanup** — with zero modifications to T3 Code.
+**Zero-dependency local MCP server for [T3 Code](https://github.com/pingdotgg/t3code)** that equips every agent (Claude Code, Codex, Antigravity, etc.) with **parallel hot-memory shadow-cloning**, **SL conversation rollback (including delegated subagents)**, and **batch sidebar cleanup** — with zero modifications to T3 Code for Claude Code & Codex, plus a bundled cross-platform [**Antigravity V3 Lossless Patch Suite**](./antigravity-patch/README.md) (macOS & Windows) to bring Antigravity to the exact same 100% lossless tier.
 
 ---
 
@@ -23,7 +23,7 @@ T3 Code's built-in MCP lets agents delegate blank subagents (`delegate_task`) or
 | :--- | :--- | :--- | :--- |
 | **Claude Code** | **100% lossless `native_fork`** (0 `Context handoff`) | **100% lossless** (`checkpoint.rollback`) | Full hot-memory cloning & rewind out of the box |
 | **Codex** | **100% lossless `native_fork`** (0 `Context handoff`) | **100% lossless** (`checkpoint.rollback`) | Full hot-memory cloning & rewind out of the box |
-| **Antigravity** | Works (`portable_context` summary handoff + explicit `warning`) | Supported when adapter exposes rollback | Unlocks **100% lossless `native_fork` + step-level rollback** when paired with an Antigravity lossless `session/fork` proxy/patch |
+| **Antigravity** | Works (`portable_context` summary handoff + explicit `warning`) | Supported when adapter exposes rollback | Use the bundled [**`antigravity-patch/` V3 Suite (macOS & Windows)**](./antigravity-patch/README.md) to unlock **100% lossless `native_fork` + lossless `checkpoint.rollback` + deadlock self-heal** |
 
 ---
 

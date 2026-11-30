@@ -10,6 +10,7 @@
   "files": [
     "server.mjs",
     "skills/",
+    "antigravity-patch/",
     "README.md",
     "README.zh-CN.md",
     "LICENSE"
